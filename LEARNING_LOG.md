@@ -75,3 +75,11 @@ Project goal: Build an end-to-end potato leaf disease classifier in PyTorch (Mob
   - Because `if val_acc > best_val_acc:` uses strict `>`, Epoch 4 (`0.1318` val loss) was saved instead of Epoch 5 (`0.1151` val loss) on the `96.98%` accuracy tie.
   - PlantVillage photos have clean, uniform backgrounds, so outdoor field photos taken on phones will generally score lower than `96.98%`.
   - Next: Merge PR #4, build `app.py` with Streamlit (`st.file_uploader()` + `torch.softmax()`), and optionally test a v2 class-weighted loss experiment to raise `Potato___healthy` recall.
+
+  ### Date: 2026-12-27 | Session Goal: Complete Streamlit app, PR #5, and cloud deployment
+- **What Was Completed:**
+  - Added `torch.softmax()` probabilities, class progress bars, and a `< 70%` borderline-confidence banner in `app.py`.
+  - Validated on 3 `data/val/` images: Early Blight (`99.6%`), Late Blight (`98.6%`), and Healthy (`62.3%` Healthy vs. `34.1%` Late Blight — confirming the `121` vs. `800` class-imbalance pull).
+  - Tested on an outdoor multi-leaf photo: low confidence (`41.9%` Early Blight, `33.1%` Healthy, `24.9%` Late Blight), showing domain shift away from PlantVillage's plain backgrounds.
+  - Trimmed `requirements.txt` to 5 cloud-safe lines using `--extra-index-url https://download.pytorch.org/whl/cpu` and unlocked `!models/leaf_model.pth` (`8.8M`) in `.gitignore`.
+  - Merged `feat/streamlit-app` into `main` via **PR #5**, deployed to Streamlit Community Cloud (`<paste-your-live-streamlit-url>`), and pinned the live link, description, and topics under GitHub **About**.
