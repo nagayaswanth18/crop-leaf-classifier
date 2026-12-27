@@ -3,7 +3,7 @@
 End-to-end potato leaf disease classifier built with PyTorch (transfer learning on MobileNetV2, trained on CPU) and deployed with Streamlit.
 
 ## Live Demo
-- **App URL:** *(https://crop-leaf-classifier-n84vlwvyvqjs4dfqz8bfvg.streamlit.app/)*
+- **App URL:** https://crop-leaf-classifier-n84vlwvyvqjs4dfqz8bfvg.streamlit.app/
 
 ## Project Structure
 - `src/split_data.py` — Reproducible 80/20 per-class split (`SEED = 42`) from `data/raw/` into `data/train/` and `data/val/`
@@ -46,3 +46,4 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
+```
