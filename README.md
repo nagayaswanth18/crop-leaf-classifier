@@ -40,7 +40,7 @@ Confusion matrix (rows = actual, cols = predicted): `[[198, 2, 0], [4, 195, 1], 
 
 ## Run Locally
 ```bash
-git clone [https://github.com/nagayaswanth18/crop-leaf-classifier.git](https://github.com/nagayaswanth18/crop-leaf-classifier.git)
+git clone https://github.com/nagayaswanth18/crop-leaf-classifier.git
 cd crop-leaf-classifier
 python3 -m venv venv
 source venv/bin/activate
