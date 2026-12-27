@@ -225,3 +225,5 @@ __marimo__/
 # Datasets and trained model weights
 data/
 models/*.pth
+
+!models/leaf_model.pth
